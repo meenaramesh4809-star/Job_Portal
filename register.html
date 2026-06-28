@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Create Account</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="css/register.css">
+<link rel="stylesheet" href="css/images.css">
+
+</head>
+
+<body>
+
+<div class="register-container">
+
+<div class="left">
+
+<h1><a href="index.html" style="color: inherit; text-decoration: none;">Join CareerVerse</a></h1>
+
+<p>
+
+Create your professional profile and
+connect with thousands of recruiters.
+
+</p>
+
+<img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=500&fit=crop" alt="Register Image" style="border-radius: 8px; width: 100%; max-width: 400px;">
+
+</div>
+
+<div class="right">
+
+    <div class="page-nav">
+        <a href="index.html#companies">Companies</a>
+        <a href="index.html#tips">Career Tips</a>
+        <a href="index.html#contact">Contact</a>
+    </div>
+
+<form id="registerForm">
+
+<h2>Create Account</h2>
+
+<div class="user-type">
+
+<label>
+
+<input type="radio" name="type" checked>
+
+Job Seeker
+
+</label>
+
+<label>
+
+<input type="radio" name="type">
+
+Employer
+
+</label>
+
+</div>
+
+<div class="row">
+
+<input type="text" placeholder="First Name">
+
+<input type="text" placeholder="Last Name">
+
+</div>
+
+<input type="email" placeholder="Email Address">
+
+<input type="tel" placeholder="Mobile Number">
+
+<input type="password" id="password"
+placeholder="Password">
+
+<div class="strength">
+
+<div id="strengthBar"></div>
+
+</div>
+
+<input type="password"
+id="confirmPassword"
+placeholder="Confirm Password">
+
+<select>
+
+<option>Select Experience</option>
+
+<option>Fresher</option>
+
+<option>1-2 Years</option>
+
+<option>3-5 Years</option>
+
+<option>5+ Years</option>
+
+</select>
+
+<input type="text"
+placeholder="Skills (React, Java, Python...)">
+
+<label class="upload">
+
+Upload Resume
+
+<input type="file">
+
+</label>
+
+<label class="terms">
+
+<input type="checkbox">
+
+I agree to Terms & Conditions
+
+</label>
+
+<button type="button" onclick="window.location.href='dashboard.html'">
+
+Create Account
+
+</button>
+
+<p style="text-align: center; margin-top: 15px;">
+
+Already have an account? <a href="login.html">Login</a>
+
+</p>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="js/register.js"></script>
+
+</body>
+</html>

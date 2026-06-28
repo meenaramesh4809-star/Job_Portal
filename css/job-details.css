@@ -1,0 +1,1549 @@
+/*=================================================
+            CAREERVERSE JOB DETAILS
+            PART 2A
+==================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+:root{
+
+    --primary:#4F46E5;
+    --secondary:#06B6D4;
+    --success:#22C55E;
+    --warning:#F59E0B;
+    --danger:#EF4444;
+
+    --dark:#111827;
+    --gray:#6B7280;
+    --light:#F8FAFC;
+    --white:#ffffff;
+
+}
+
+body{
+
+    background:#F4F7FC;
+    color:var(--dark);
+    line-height:1.6;
+
+}
+
+a{
+
+    text-decoration:none;
+    color:inherit;
+
+}
+
+img{
+
+    max-width:100%;
+    display:block;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+/*=================================================
+                    NAVBAR
+==================================================*/
+
+header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    z-index:999;
+
+    background:rgba(255,255,255,.9);
+
+    backdrop-filter:blur(14px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.navbar{
+
+    width:90%;
+
+    height:80px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.logo{
+
+    font-size:30px;
+
+    font-weight:700;
+
+    color:var(--primary);
+
+}
+
+.logo i{
+
+    margin-right:10px;
+
+}
+
+.navbar ul{
+
+    display:flex;
+
+    gap:35px;
+
+}
+
+.navbar li a{
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.navbar li a:hover{
+
+    color:var(--primary);
+
+}
+
+.profile-btn{
+
+    border:none;
+
+    background:none;
+
+    cursor:pointer;
+
+}
+
+.profile-btn img{
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:50%;
+
+    border:3px solid var(--primary);
+
+}
+
+/*=================================================
+                HERO BANNER
+==================================================*/
+
+.job-banner{
+
+    margin-top:80px;
+
+    height:380px;
+
+    background:
+
+    linear-gradient(rgba(0,0,0,.55),
+    rgba(0,0,0,.55)),
+
+    url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1600")
+    center/cover;
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.overlay{
+
+    width:90%;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    color:white;
+
+}
+
+.company{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:30px;
+
+}
+
+.logo-box{
+
+    width:120px;
+
+    height:120px;
+
+    background:white;
+
+    border-radius:25px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#EA4335;
+
+    font-size:60px;
+
+}
+
+.company h1{
+
+    font-size:48px;
+
+    margin-bottom:10px;
+
+}
+
+.company h3{
+
+    margin-bottom:8px;
+
+    font-weight:500;
+
+}
+
+.company p{
+
+    opacity:.9;
+
+}
+
+/*=================================================
+              APPLY BUTTONS
+==================================================*/
+
+.apply-section{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+.save{
+
+    background:white;
+
+    color:var(--primary);
+
+    border:none;
+
+    padding:16px 32px;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.save:hover{
+
+    background:#EEF2FF;
+
+}
+
+.apply{
+
+    background:linear-gradient(
+    45deg,
+    var(--primary),
+    var(--secondary));
+
+    color:white;
+
+    border:none;
+
+    padding:16px 40px;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.apply:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 25px rgba(79,70,229,.35);
+
+}
+
+/*=================================================
+                MAIN LAYOUT
+==================================================*/
+
+.container{
+
+    width:90%;
+
+    margin:60px auto;
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:35px;
+
+}
+
+/*=================================================
+                    CARDS
+==================================================*/
+
+.card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.07);
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 18px 40px rgba(79,70,229,.12);
+
+}
+
+.card h2{
+
+    margin-bottom:25px;
+
+    color:var(--primary);
+
+    font-size:28px;
+
+}
+
+/*=================================================
+                OVERVIEW GRID
+==================================================*/
+
+.info-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+}
+
+.info-grid div{
+
+    background:#F8FAFC;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    transition:.3s;
+
+}
+
+.info-grid div:hover{
+
+    background:#EEF2FF;
+
+}
+
+.info-grid i{
+
+    color:var(--primary);
+
+    font-size:26px;
+
+    margin-bottom:15px;
+
+}
+
+.info-grid p{
+
+    margin-top:10px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+}
+
+/*=================================================
+            DESCRIPTION
+==================================================*/
+
+.card p{
+
+    color:var(--gray);
+
+    font-size:17px;
+
+    line-height:1.9;
+
+}
+
+/*=================================================
+            LISTS
+==================================================*/
+
+.card ul{
+
+    padding-left:20px;
+
+    list-style:disc;
+
+}
+
+.card ul li{
+
+    margin-bottom:14px;
+
+    color:var(--gray);
+
+    font-size:16px;
+
+}
+
+/*=================================================
+                BENEFIT TAGS
+==================================================*/
+
+.tags{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+}
+
+.tags span{
+
+    background:#EEF2FF;
+
+    color:var(--primary);
+
+    padding:12px 20px;
+
+    border-radius:30px;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.tags span:hover{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+/*=================================================
+                CAREERVERSE
+              JOB DETAILS - PART 2B
+        SIDEBAR • RECRUITER • SIMILAR JOBS
+==================================================*/
+
+/*===============
+    RIGHT SIDEBAR
+================*/
+
+.right{
+
+    position:sticky;
+
+    top:100px;
+
+    align-self:start;
+
+}
+
+/*===============
+    SIDEBAR CARD
+================*/
+
+.side-card{
+
+    background:#ffffff;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.side-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 18px 45px rgba(79,70,229,.15);
+
+}
+
+.side-card h3{
+
+    font-size:24px;
+
+    color:var(--primary);
+
+    margin-bottom:25px;
+
+}
+
+/*===============
+ QUICK DETAILS
+================*/
+
+.quick{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+.quick p{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px;
+
+    background:#F8FAFC;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+}
+
+.quick p:hover{
+
+    background:#EEF2FF;
+
+}
+
+.quick i{
+
+    color:var(--primary);
+
+    margin-right:10px;
+
+}
+
+.quick span{
+
+    font-weight:600;
+
+    color:var(--dark);
+
+}
+
+/*===============
+ RECRUITER
+================*/
+
+.recruiter{
+
+    text-align:center;
+
+}
+
+.recruiter img{
+
+    width:110px;
+
+    height:110px;
+
+    border-radius:50%;
+
+    margin:auto;
+
+    border:5px solid #EEF2FF;
+
+    margin-bottom:20px;
+
+}
+
+.recruiter h4{
+
+    font-size:24px;
+
+    margin-bottom:8px;
+
+}
+
+.recruiter p{
+
+    color:var(--gray);
+
+    margin-bottom:25px;
+
+}
+
+.recruiter button{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:35px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    color:white;
+
+    background:linear-gradient(
+    45deg,
+    var(--primary),
+    var(--secondary));
+
+    transition:.3s;
+
+}
+
+.recruiter button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 25px rgba(79,70,229,.30);
+
+}
+
+/*===============
+ MINI JOBS
+================*/
+
+.mini-job{
+
+    padding:20px;
+
+    border-radius:15px;
+
+    background:#F8FAFC;
+
+    margin-bottom:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.mini-job:hover{
+
+    background:#EEF2FF;
+
+    transform:translateX(6px);
+
+}
+
+.mini-job h4{
+
+    color:var(--dark);
+
+    margin-bottom:6px;
+
+}
+
+.mini-job p{
+
+    color:var(--gray);
+
+    font-size:15px;
+
+}
+
+/*===============
+ SHARE CARD
+================*/
+
+.share-icons{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:20px;
+
+}
+
+.share-icons a{
+
+    width:52px;
+
+    height:52px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#EEF2FF;
+
+    color:var(--primary);
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+.share-icons a:hover{
+
+    background:var(--primary);
+
+    color:white;
+
+    transform:scale(1.08);
+
+}
+
+/*===============
+ COMPANY STATS
+================*/
+
+.company-stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:15px;
+
+    margin-top:20px;
+
+}
+
+.company-stats div{
+
+    text-align:center;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    background:#F8FAFC;
+
+}
+
+.company-stats h2{
+
+    color:var(--primary);
+
+    margin-bottom:5px;
+
+}
+
+.company-stats p{
+
+    font-size:14px;
+
+    color:var(--gray);
+
+}
+
+/*===============
+ BUTTONS
+================*/
+
+button{
+
+    transition:.3s ease;
+
+}
+
+button:hover{
+
+    opacity:.95;
+
+}
+
+/*===============
+ SAVE BUTTON
+================*/
+
+.save{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+.save i{
+
+    transition:.3s;
+
+}
+
+.save:hover i{
+
+    color:#EF4444;
+
+    transform:scale(1.2);
+
+}
+
+/*===============
+ APPLY BUTTON
+================*/
+
+.apply{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+}
+
+.apply i{
+
+    transition:.3s;
+
+}
+
+.apply:hover i{
+
+    transform:translateX(5px);
+
+}
+
+/*===============
+ CUSTOM SCROLLBAR
+================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#f1f1f1;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#4F46E5;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#3730A3;
+
+}
+/*=================================================
+        CAREERVERSE JOB DETAILS
+               PART 2C
+      MODAL • RESPONSIVE • DARK MODE
+==================================================*/
+
+/*==========================
+        APPLY MODAL
+===========================*/
+
+.modal{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.55);
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+    padding:20px;
+
+}
+
+.modal.active{
+
+    display:flex;
+
+    animation:fadeIn .35s ease;
+
+}
+
+.modal-box{
+
+    width:100%;
+
+    max-width:600px;
+
+    background:#fff;
+
+    border-radius:25px;
+
+    padding:40px;
+
+    position:relative;
+
+    animation:popup .35s ease;
+
+    box-shadow:0 25px 60px rgba(0,0,0,.25);
+
+}
+
+.close{
+
+    position:absolute;
+
+    right:25px;
+
+    top:20px;
+
+    font-size:34px;
+
+    cursor:pointer;
+
+    color:#777;
+
+    transition:.3s;
+
+}
+
+.close:hover{
+
+    color:#EF4444;
+
+    transform:rotate(90deg);
+
+}
+
+.modal-box h2{
+
+    color:var(--primary);
+
+    margin-bottom:25px;
+
+}
+
+.modal-box input,
+.modal-box textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:18px;
+
+    border:1px solid #ddd;
+
+    border-radius:12px;
+
+    font-size:16px;
+
+    outline:none;
+
+    transition:.3s;
+
+}
+
+.modal-box textarea{
+
+    resize:none;
+
+    min-height:150px;
+
+}
+
+.modal-box input:focus,
+.modal-box textarea:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 0 4px rgba(79,70,229,.12);
+
+}
+
+.modal-box button{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:12px;
+
+    color:#fff;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    background:linear-gradient(45deg,var(--primary),var(--secondary));
+
+    transition:.3s;
+
+}
+
+.modal-box button:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/*==========================
+      FADE ANIMATION
+===========================*/
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
+
+@keyframes popup{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px) scale(.95);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0) scale(1);
+
+}
+
+}
+
+@keyframes floatCard{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-6px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/*==========================
+      CARD ANIMATION
+===========================*/
+
+.card,
+.side-card{
+
+animation:floatCard 5s ease-in-out infinite;
+
+}
+
+.card:nth-child(even){
+
+animation-delay:1s;
+
+}
+
+.side-card:nth-child(2){
+
+animation-delay:1.5s;
+
+}
+
+/*==========================
+       DARK MODE
+===========================*/
+
+body.dark{
+
+    background:#0F172A;
+
+    color:#fff;
+
+}
+
+body.dark header{
+
+    background:rgba(15,23,42,.9);
+
+}
+
+body.dark .card,
+body.dark .side-card{
+
+    background:#1E293B;
+
+}
+
+body.dark .card p,
+body.dark .card li,
+body.dark .quick p,
+body.dark .mini-job p,
+body.dark .recruiter p{
+
+    color:#CBD5E1;
+
+}
+
+body.dark .card h2,
+body.dark .side-card h3,
+body.dark .mini-job h4,
+body.dark .recruiter h4{
+
+    color:#fff;
+
+}
+
+body.dark .info-grid div,
+body.dark .mini-job,
+body.dark .quick p,
+body.dark .company-stats div{
+
+    background:#334155;
+
+}
+
+body.dark .tags span{
+
+    background:#334155;
+
+    color:#93C5FD;
+
+}
+
+body.dark .modal-box{
+
+    background:#1E293B;
+
+}
+
+body.dark .modal-box input,
+body.dark .modal-box textarea{
+
+    background:#334155;
+
+    border-color:#475569;
+
+    color:#fff;
+
+}
+
+body.dark .close{
+
+    color:#fff;
+
+}
+
+/*==========================
+      RESPONSIVE
+===========================*/
+
+@media(max-width:1100px){
+
+.container{
+
+grid-template-columns:1fr;
+
+}
+
+.right{
+
+position:static;
+
+}
+
+}
+
+@media(max-width:900px){
+
+.navbar{
+
+flex-direction:column;
+
+height:auto;
+
+padding:20px 0;
+
+gap:20px;
+
+}
+
+.navbar ul{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:18px;
+
+}
+
+.overlay{
+
+flex-direction:column;
+
+text-align:center;
+
+gap:35px;
+
+}
+
+.company{
+
+flex-direction:column;
+
+}
+
+.company h1{
+
+font-size:36px;
+
+}
+
+.apply-section{
+
+flex-direction:column;
+
+width:100%;
+
+}
+
+.save,
+.apply{
+
+width:100%;
+
+justify-content:center;
+
+}
+
+.info-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.job-banner{
+
+height:auto;
+
+padding:70px 0;
+
+}
+
+.logo-box{
+
+width:90px;
+
+height:90px;
+
+font-size:46px;
+
+}
+
+.company h1{
+
+font-size:30px;
+
+}
+
+.card{
+
+padding:25px;
+
+}
+
+.side-card{
+
+padding:25px;
+
+}
+
+.modal-box{
+
+padding:25px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.navbar{
+
+width:95%;
+
+}
+
+.container{
+
+width:95%;
+
+}
+
+.card h2{
+
+font-size:22px;
+
+}
+
+.side-card h3{
+
+font-size:20px;
+
+}
+
+.company h1{
+
+font-size:26px;
+
+}
+
+.company h3{
+
+font-size:18px;
+
+}
+
+.logo{
+
+font-size:24px;
+
+}
+
+.profile-btn img{
+
+width:42px;
+
+height:42px;
+
+}
+
+.modal-box{
+
+border-radius:18px;
+
+}
+
+.modal-box h2{
+
+font-size:24px;
+
+}
+
+}
+
+/*==========================
+    HOVER EFFECTS
+===========================*/
+
+.card:hover,
+.side-card:hover{
+
+transition:.35s;
+
+}
+
+button{
+
+transition:.3s ease;
+
+}
+
+input,
+textarea{
+
+transition:.3s;
+
+}
+
+.tags span{
+
+cursor:pointer;
+
+}
+
+.tags span:hover{
+
+transform:translateY(-2px);
+
+}
+/*===========================
+        TOAST
+===========================*/
+
+.toast{
+
+position:fixed;
+
+bottom:30px;
+
+right:30px;
+
+background:#4F46E5;
+
+color:white;
+
+padding:15px 30px;
+
+border-radius:10px;
+
+opacity:0;
+
+pointer-events:none;
+
+transition:.4s;
+
+z-index:99999;
+
+font-weight:500;
+
+}
+
+.toast.show{
+
+opacity:1;
+
+transform:translateY(-10px);
+
+}
+
+/*===========================
+        PAGE LOADING
+===========================*/
+
+body{
+
+opacity:0;
+
+transition:1s;
+
+}
+
+body.loaded{
+
+opacity:1;
+
+}

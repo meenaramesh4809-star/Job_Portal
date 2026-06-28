@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>CareerVerse | Post New Job</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+        href="css/post-job.css">
+    <link rel="stylesheet" href="css/images.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-briefcase"></i>
+
+            <a href="index.html" style="color: inherit; text-decoration: none;">CareerVerse</a>
+
+        </div>
+
+        <div class="actions">
+
+            <a href="index.html#companies" class="nav-link">Companies</a>
+            <a href="index.html#tips" class="nav-link">Career Tips</a>
+            <a href="index.html#contact" class="nav-link">Contact</a>
+
+            <button class="theme-btn">
+
+                🌙
+
+            </button>
+
+            <a href="employer-dashboard.html"
+                class="dashboard-btn">
+
+                Dashboard
+
+            </a>
+
+        </div>
+
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <h1>
+
+        Post a New Job
+
+    </h1>
+
+    <p>
+
+        Reach thousands of qualified candidates by creating a professional job listing.
+
+    </p>
+
+</section>
+
+<section class="container">
+
+<form id="jobForm">
+
+<!-- Company Information -->
+
+<div class="card">
+
+<h2>
+
+Company Information
+
+</h2>
+
+<div class="grid">
+
+<div class="form-group">
+
+<label>
+
+Company Name
+
+</label>
+
+<input
+type="text"
+placeholder="CareerVerse Pvt Ltd"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label>
+
+Website
+
+</label>
+
+<input
+type="url"
+placeholder="https://company.com">
+
+</div>
+
+<div class="form-group">
+
+<label>
+
+Location
+
+</label>
+
+<input
+type="text"
+placeholder="Chennai, India">
+
+</div>
+
+<div class="form-group">
+
+<label>
+
+Company Logo
+
+</label>
+
+<input
+type="file">
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Job Details -->
+
+<div class="card">
+
+<h2>
+
+Job Details
+
+</h2>
+
+<div class="grid">
+
+<div class="form-group">
+
+<label>
+
+Job Title
+
+</label>
+
+<input
+type="text"
+placeholder="Frontend Developer"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label>
+
+Category
+
+</label>
+
+<select>
+
+<option>Software Development</option>
+
+<option>UI/UX Design</option>
+
+<option>Marketing</option>
+
+<option>Sales</option>
+
+<option>Finance</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>
+
+Employment Type
+
+</label>
+
+<select>
+
+<option>Full Time</option>
+
+<option>Part Time</option>
+
+<option>Internship</option>
+
+<option>Contract</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>
+
+Work Mode
+
+</label>
+
+<select>
+
+<option>Remote</option>
+
+<option>Hybrid</option>
+
+<option>On-site</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>
+
+Experience
+
+</label>
+
+<input
+type="text"
+placeholder="2-4 Years">
+
+</div>
+
+<div class="form-group">
+
+<label>
+
+Salary Range
+
+</label>
+
+<input
+type="text"
+placeholder="₹8 - ₹15 LPA">
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Skills -->
+
+<div class="card">
+
+<h2>
+
+Required Skills
+
+</h2>
+
+<input
+type="text"
+class="skills"
+placeholder="React, JavaScript, HTML, CSS">
+
+</div>
+
+<!-- Description -->
+
+<div class="card">
+
+<h2>
+
+Job Description
+
+</h2>
+
+<textarea
+rows="8"
+placeholder="Write detailed job description..."></textarea>
+
+</div>
+
+<!-- Responsibilities -->
+
+<div class="card">
+
+<h2>
+
+Responsibilities
+
+</h2>
+
+<textarea
+rows="8"
+placeholder="List responsibilities..."></textarea>
+
+</div>
+
+<!-- Requirements -->
+
+<div class="card">
+
+<h2>
+
+Requirements
+
+</h2>
+
+<textarea
+rows="8"
+placeholder="Educational qualifications, certifications..."></textarea>
+
+</div>
+
+<!-- Benefits -->
+
+<div class="card">
+
+<h2>
+
+Benefits
+
+</h2>
+
+<textarea
+rows="6"
+placeholder="Health insurance, Bonus, Remote work..."></textarea>
+
+</div>
+
+<!-- Deadline -->
+
+<div class="card">
+
+<h2>
+
+Application Deadline
+
+</h2>
+
+<input
+type="date">
+
+</div>
+
+<!-- Buttons -->
+
+<div class="button-group">
+
+<button
+type="button"
+class="preview">
+
+<i class="fa-solid fa-eye"></i>
+
+Preview
+
+</button>
+
+<button
+type="button"
+class="draft">
+
+<i class="fa-solid fa-floppy-disk"></i>
+
+Save Draft
+
+</button>
+
+<button
+type="button"
+class="publish"
+onclick="window.location.href='employer-dashboard.html'">
+
+<i class="fa-solid fa-paper-plane"></i>
+
+Publish Job
+
+</button>
+
+</div>
+
+</form>
+
+</section>
+
+<script src="js/post-job.js"></script>
+
+</body>
+
+</html>

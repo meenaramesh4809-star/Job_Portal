@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareerVerse | Resume Builder</title>
+
+    <!-- Google Font -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/resume-builder.css">
+    <link rel="stylesheet" href="css/images.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-file"></i>
+
+            <a href="index.html" style="color: inherit; text-decoration: none;">CareerVerse Resume Builder</a>
+
+        </div>
+
+        <div class="nav-actions">
+
+            <a href="index.html#companies" class="nav-link">Companies</a>
+            <a href="index.html#tips" class="nav-link">Career Tips</a>
+            <a href="index.html#contact" class="nav-link">Contact</a>
+
+            <button class="theme-btn">
+
+                🌙
+
+            </button>
+
+            <a href="dashboard.html" class="dashboard-btn">
+
+                Dashboard
+
+            </a>
+
+        </div>
+
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <h1>Create Your Professional Resume</h1>
+
+    <p>
+
+        Build a beautiful ATS-friendly resume in minutes.
+
+    </p>
+
+</section>
+
+<div class="resume-container">
+
+    <!-- ================= FORM ================= -->
+
+    <section class="resume-form">
+
+        <form id="resumeForm">
+
+            <!-- Personal -->
+
+            <div class="card">
+
+                <h2>Personal Information</h2>
+
+                <input type="text" id="name" placeholder="Full Name">
+
+                <input type="text" id="designation" placeholder="Professional Title">
+
+                <input type="email" id="email" placeholder="Email">
+
+                <input type="text" id="phone" placeholder="Phone Number">
+
+                <input type="text" id="location" placeholder="Location">
+
+                <input type="file" id="photo">
+
+            </div>
+
+            <!-- Summary -->
+
+            <div class="card">
+
+                <h2>Career Objective</h2>
+
+                <textarea id="summary" rows="5"
+                    placeholder="Write your professional summary..."></textarea>
+
+            </div>
+
+            <!-- Education -->
+
+            <div class="card">
+
+                <h2>Education</h2>
+
+                <textarea id="education"
+                    rows="6"
+                    placeholder="Degree, College, Year"></textarea>
+
+            </div>
+
+            <!-- Experience -->
+
+            <div class="card">
+
+                <h2>Experience</h2>
+
+                <textarea id="experience"
+                    rows="6"
+                    placeholder="Company, Position, Responsibilities"></textarea>
+
+            </div>
+
+            <!-- Skills -->
+
+            <div class="card">
+
+                <h2>Skills</h2>
+
+                <textarea id="skills"
+                    rows="5"
+                    placeholder="HTML, CSS, JavaScript, React..."></textarea>
+
+            </div>
+
+            <!-- Projects -->
+
+            <div class="card">
+
+                <h2>Projects</h2>
+
+                <textarea id="projects"
+                    rows="6"
+                    placeholder="Project Name, Description"></textarea>
+
+            </div>
+
+            <!-- Certifications -->
+
+            <div class="card">
+
+                <h2>Certifications</h2>
+
+                <textarea id="certifications"
+                    rows="5"
+                    placeholder="AWS, Azure, Google..."></textarea>
+
+            </div>
+
+            <!-- Languages -->
+
+            <div class="card">
+
+                <h2>Languages</h2>
+
+                <input type="text"
+                    id="languages"
+                    placeholder="English, Tamil, Hindi">
+
+            </div>
+
+            <!-- Buttons -->
+
+            <div class="button-group">
+
+                <button
+                    type="button"
+                    class="preview">
+
+                    <i class="fa-solid fa-eye"></i>
+
+                    Preview
+
+                </button>
+
+                <button
+                    type="button"
+                    class="save">
+
+                    <i class="fa-solid fa-floppy-disk"></i>
+
+                    Save Resume
+
+                </button>
+
+                <button
+                    type="button"
+                    class="download">
+
+                    <i class="fa-solid fa-download"></i>
+
+                    Download PDF
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+    <!-- ================= LIVE PREVIEW ================= -->
+
+    <aside class="resume-preview">
+
+        <div id="resume">
+
+            <div class="preview-header">
+
+                <img src="https://i.pravatar.cc/150?img=5"
+                    id="previewImage"
+                    alt="Profile"
+                    style="border-radius: 50%; width: 120px; height: 120px; object-fit: cover;">
+
+                <h1 id="previewName">
+
+                    Your Name
+
+                </h1>
+
+                <h3 id="previewDesignation">
+
+                    Professional Title
+
+                </h3>
+
+                <p>
+
+                    <span id="previewEmail">Email</span> |
+
+                    <span id="previewPhone">Phone</span> |
+
+                    <span id="previewLocation">Location</span>
+
+                </p>
+
+            </div>
+
+            <hr>
+
+            <section>
+
+                <h2>Career Objective</h2>
+
+                <p id="previewSummary">
+
+                    Your summary appears here...
+
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>Education</h2>
+
+                <p id="previewEducation"></p>
+
+            </section>
+
+            <section>
+
+                <h2>Experience</h2>
+
+                <p id="previewExperience"></p>
+
+            </section>
+
+            <section>
+
+                <h2>Skills</h2>
+
+                <p id="previewSkills"></p>
+
+            </section>
+
+            <section>
+
+                <h2>Projects</h2>
+
+                <p id="previewProjects"></p>
+
+            </section>
+
+            <section>
+
+                <h2>Certifications</h2>
+
+                <p id="previewCertifications"></p>
+
+            </section>
+
+            <section>
+
+                <h2>Languages</h2>
+
+                <p id="previewLanguages"></p>
+
+            </section>
+
+        </div>
+
+    </aside>
+
+</div>
+
+<script src="js/resume-builder.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>CareerVerse | Candidate Profile</title>
+
+    <!-- Google Font -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+        href="css/candidate-profile.css">    <link rel=\"stylesheet\" href=\"css/images.css\">
+</head>
+
+<body>
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-briefcase"></i>
+
+            <a href="index.html" style="color: inherit; text-decoration: none;">CareerVerse</a>
+
+        </div>
+
+        <div class="nav-actions">
+
+            <a href="index.html#companies" class="nav-link">Companies</a>
+            <a href="index.html#tips" class="nav-link">Career Tips</a>
+            <a href="index.html#contact" class="nav-link">Contact</a>
+
+            <button class="theme-btn">
+
+                🌙
+
+            </button>
+
+            <a href="dashboard.html"
+                class="dashboard-btn">
+
+                Dashboard
+
+            </a>
+
+        </div>
+
+    </nav>
+
+</header>
+
+<!-- Hero -->
+
+<section class="hero">
+
+    <h1>
+
+        Candidate Profile
+
+    </h1>
+
+    <p>
+
+        Build a professional profile and stand out to recruiters.
+
+    </p>
+
+</section>
+
+<div class="container">
+
+<form id="profileForm">
+
+<!-- Profile Card -->
+
+<div class="card">
+
+<h2>
+
+Profile Picture
+
+</h2>
+
+<div class="profile-upload">
+
+<img src="https://i.pravatar.cc/150?img=12"
+     alt="Profile Photo"
+     id="profilePreview"
+     style="border-radius: 50%; width: 150px; height: 150px; object-fit: cover; border: 4px solid #007bff;">
+
+<input type="file"
+       id="profileImage"
+       accept="image/*"
+       style="display: none;">
+
+<button type="button" onclick="document.getElementById('profileImage').click()" style="margin-top: 10px;">
+  Change Photo
+</button>
+
+</div>
+
+</div>
+
+<!-- Personal Information -->
+
+<div class="card">
+
+<h2>
+
+Personal Information
+
+</h2>
+
+<div class="grid">
+
+<div class="form-group">
+
+<label>Full Name</label>
+
+<input
+type="text"
+placeholder="John Doe"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label>Email</label>
+
+<input
+type="email"
+placeholder="john@example.com"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label>Phone</label>
+
+<input
+type="tel"
+placeholder="+91 9876543210">
+
+</div>
+
+<div class="form-group">
+
+<label>Location</label>
+
+<input
+type="text"
+placeholder="Chennai, India">
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Professional Summary -->
+
+<div class="card">
+
+<h2>
+
+Professional Summary
+
+</h2>
+
+<textarea
+rows="6"
+placeholder="Write a short professional summary..."></textarea>
+
+</div>
+
+<!-- Work Experience -->
+
+<div class="card">
+
+<h2>
+
+Work Experience
+
+</h2>
+
+<textarea
+rows="8"
+placeholder="Company, Position, Duration, Responsibilities..."></textarea>
+
+</div>
+
+<!-- Education -->
+
+<div class="card">
+
+<h2>
+
+Education
+
+</h2>
+
+<textarea
+rows="6"
+placeholder="Degree, College, Year..."></textarea>
+
+</div>
+
+<!-- Skills -->
+
+<div class="card">
+
+<h2>
+
+Skills
+
+</h2>
+
+<input
+type="text"
+class="skills"
+placeholder="HTML, CSS, JavaScript, React, Node.js">
+
+</div>
+
+<!-- Certifications -->
+
+<div class="card">
+
+<h2>
+
+Certifications
+
+</h2>
+
+<textarea
+rows="5"
+placeholder="AWS, Google, Microsoft Certifications..."></textarea>
+
+</div>
+
+<!-- Languages -->
+
+<div class="card">
+
+<h2>
+
+Languages
+
+</h2>
+
+<input
+type="text"
+placeholder="English, Tamil, Hindi">
+
+</div>
+
+<!-- Portfolio -->
+
+<div class="card">
+
+<h2>
+
+Portfolio Links
+
+</h2>
+
+<div class="grid">
+
+<div class="form-group">
+
+<label>GitHub</label>
+
+<input
+type="url"
+placeholder="https://github.com/username">
+
+</div>
+
+<div class="form-group">
+
+<label>LinkedIn</label>
+
+<input
+type="url"
+placeholder="https://linkedin.com/in/username">
+
+</div>
+
+<div class="form-group">
+
+<label>Portfolio Website</label>
+
+<input
+type="url"
+placeholder="https://yourportfolio.com">
+
+</div>
+
+<div class="form-group">
+
+<label>Resume</label>
+
+<input
+type="file">
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Job Preferences -->
+
+<div class="card">
+
+<h2>
+
+Job Preferences
+
+</h2>
+
+<div class="grid">
+
+<div class="form-group">
+
+<label>Preferred Role</label>
+
+<input
+type="text"
+placeholder="Frontend Developer">
+
+</div>
+
+<div class="form-group">
+
+<label>Expected Salary</label>
+
+<input
+type="text"
+placeholder="₹8 - ₹12 LPA">
+
+</div>
+
+<div class="form-group">
+
+<label>Preferred Location</label>
+
+<input
+type="text"
+placeholder="Bangalore / Remote">
+
+</div>
+
+<div class="form-group">
+
+<label>Notice Period</label>
+
+<select>
+
+<option>Immediate</option>
+<option>15 Days</option>
+<option>30 Days</option>
+<option>60 Days</option>
+
+</select>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Buttons -->
+
+<div class="button-group">
+
+<button
+type="button"
+class="preview">
+
+<i class="fa-solid fa-eye"></i>
+
+Preview
+
+</button>
+
+<button
+type="button"
+class="save">
+
+<i class="fa-solid fa-floppy-disk"></i>
+
+Save Profile
+
+</button>
+
+<button
+type="submit"
+class="update">
+
+<i class="fa-solid fa-user-check"></i>
+
+Update Profile
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+<script src="js/candidate-profile.js"></script>
+
+</body>
+
+</html>

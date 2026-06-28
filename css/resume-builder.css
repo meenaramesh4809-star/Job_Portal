@@ -1,0 +1,801 @@
+/*==================================================
+        CAREERVERSE - RESUME BUILDER
+                PART 2A
+===================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+:root{
+
+    --primary:#4F46E5;
+    --secondary:#06B6D4;
+    --success:#22C55E;
+    --warning:#F59E0B;
+    --danger:#EF4444;
+
+    --dark:#111827;
+    --gray:#6B7280;
+    --light:#F8FAFC;
+    --white:#ffffff;
+
+}
+
+body{
+
+    background:#F4F7FC;
+
+    color:var(--dark);
+
+    line-height:1.6;
+
+}
+
+/*=====================
+       NAVBAR
+======================*/
+
+header{
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+    background:#fff;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.navbar{
+
+    width:90%;
+
+    max-width:1400px;
+
+    margin:auto;
+
+    height:80px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.logo{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    color:var(--primary);
+
+}
+
+.logo i{
+
+    margin-right:10px;
+
+}
+
+.nav-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.theme-btn{
+
+    width:45px;
+
+    height:45px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    background:#EEF2FF;
+
+    font-size:18px;
+
+}
+
+.nav-link{
+
+    text-decoration:none;
+
+    color:var(--primary);
+
+    font-weight:600;
+
+    padding:10px 16px;
+
+    border-radius:12px;
+
+    border:1px solid #E5E7EB;
+
+    transition:.3s;
+
+}
+
+.nav-link:hover{
+
+    background:#EEF2FF;
+
+}
+
+.dashboard-btn{
+
+    text-decoration:none;
+
+    color:#fff;
+
+    background:var(--primary);
+
+    padding:12px 22px;
+
+    border-radius:10px;
+
+    transition:.3s;
+
+}
+
+.dashboard-btn:hover{
+
+    background:#3730A3;
+
+}
+
+/*=====================
+        HERO
+======================*/
+
+.hero{
+
+    background:linear-gradient(135deg,#4F46E5,#06B6D4);
+
+    color:#fff;
+
+    text-align:center;
+
+    padding:70px 20px;
+
+}
+
+.hero h1{
+
+    font-size:42px;
+
+    margin-bottom:15px;
+
+}
+
+.hero p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    opacity:.9;
+
+}
+
+/*=====================
+   MAIN CONTAINER
+======================*/
+
+.resume-container{
+
+    width:95%;
+
+    max-width:1450px;
+
+    margin:40px auto;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:35px;
+
+    align-items:start;
+
+}
+
+/*=====================
+        FORM
+======================*/
+
+.resume-form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+.card{
+
+    background:#fff;
+
+    padding:28px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.card h2{
+
+    color:var(--primary);
+
+    margin-bottom:20px;
+
+}
+
+/*=====================
+      INPUTS
+======================*/
+
+.card input,
+.card textarea{
+
+    width:100%;
+
+    margin-bottom:18px;
+
+    padding:14px;
+
+    border:1px solid #D1D5DB;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+.card textarea{
+
+    resize:vertical;
+
+}
+
+.card input:focus,
+.card textarea:focus{
+
+    outline:none;
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 0 4px rgba(79,70,229,.12);
+
+}
+
+/*=====================
+     FILE INPUT
+======================*/
+
+input[type="file"]{
+
+    padding:12px;
+
+    border:2px dashed #CBD5E1;
+
+    background:#F8FAFC;
+
+    cursor:pointer;
+
+}
+/*==================================================
+        CAREERVERSE - RESUME BUILDER
+                PART 2B
+===================================================*/
+
+/*=====================
+    RESUME PREVIEW
+======================*/
+
+.resume-preview{
+
+    position:sticky;
+
+    top:100px;
+
+}
+
+#resume{
+
+    background:#fff;
+
+    padding:40px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    min-height:900px;
+
+}
+
+/*=====================
+    PREVIEW HEADER
+======================*/
+
+.preview-header{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+}
+
+.preview-header img{
+
+    width:120px;
+
+    height:120px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:5px solid var(--primary);
+
+    margin-bottom:15px;
+
+}
+
+.preview-header h1{
+
+    font-size:34px;
+
+    margin-bottom:8px;
+
+}
+
+.preview-header h3{
+
+    color:var(--primary);
+
+    margin-bottom:10px;
+
+}
+
+.preview-header p{
+
+    color:var(--gray);
+
+}
+
+#resume hr{
+
+    margin:25px 0;
+
+    border:none;
+
+    height:2px;
+
+    background:#E5E7EB;
+
+}
+
+/*=====================
+    RESUME SECTIONS
+======================*/
+
+#resume section{
+
+    margin-bottom:25px;
+
+}
+
+#resume section h2{
+
+    color:var(--primary);
+
+    font-size:20px;
+
+    margin-bottom:10px;
+
+    border-left:5px solid var(--primary);
+
+    padding-left:10px;
+
+}
+
+#resume section p{
+
+    color:#374151;
+
+    white-space:pre-wrap;
+
+    line-height:1.8;
+
+}
+
+/*=====================
+     BUTTON GROUP
+======================*/
+
+.button-group{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:20px;
+
+    margin:30px 0;
+
+    flex-wrap:wrap;
+
+}
+
+.button-group button{
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:15px 28px;
+
+    border-radius:12px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.button-group button i{
+
+    margin-right:8px;
+
+}
+
+.preview{
+
+    background:#EEF2FF;
+
+    color:var(--primary);
+
+}
+
+.preview:hover{
+
+    background:#DDE6FF;
+
+    transform:translateY(-3px);
+
+}
+
+.save{
+
+    background:#E5E7EB;
+
+    color:#374151;
+
+}
+
+.save:hover{
+
+    background:#D1D5DB;
+
+    transform:translateY(-3px);
+
+}
+
+.download{
+
+    background:linear-gradient(135deg,var(--primary),var(--secondary));
+
+    color:white;
+
+}
+
+.download:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 24px rgba(79,70,229,.25);
+
+}
+
+/*=====================
+      CARD EFFECT
+======================*/
+
+.card{
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 18px 35px rgba(0,0,0,.10);
+
+}
+
+/*=====================
+       TOAST
+======================*/
+
+.toast{
+
+    position:fixed;
+
+    right:30px;
+
+    bottom:30px;
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:15px 25px;
+
+    border-radius:10px;
+
+    opacity:0;
+
+    transform:translateY(30px);
+
+    transition:.35s;
+
+    z-index:9999;
+
+}
+
+.toast.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/*=====================
+      SCROLLBAR
+======================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#ECECEC;
+
+}
+
+/*=====================
+      PAGE LOAD
+======================*/
+
+body{
+
+    opacity:0;
+
+    transition:1s;
+
+}
+
+body.loaded{
+
+    opacity:1;
+
+}
+
+/*=====================
+      DARK MODE
+======================*/
+
+body.dark{
+
+    background:#0F172A;
+
+    color:white;
+
+}
+
+body.dark header{
+
+    background:#1E293B;
+
+}
+
+body.dark .card,
+body.dark #resume{
+
+    background:#1E293B;
+
+}
+
+body.dark input,
+body.dark textarea{
+
+    background:#334155;
+
+    color:white;
+
+    border-color:#475569;
+
+}
+
+body.dark #resume section p{
+
+    color:#E2E8F0;
+
+}
+
+body.dark .theme-btn{
+
+    background:#334155;
+
+}
+
+body.dark hr{
+
+    background:#475569;
+
+}
+
+/*=====================
+     RESPONSIVE
+======================*/
+
+@media(max-width:1100px){
+
+.resume-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.resume-preview{
+
+    position:static;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.navbar{
+
+    flex-direction:column;
+
+    height:auto;
+
+    padding:20px 0;
+
+    gap:20px;
+
+}
+
+.hero h1{
+
+    font-size:34px;
+
+}
+
+.button-group{
+
+    flex-direction:column;
+
+}
+
+.button-group button{
+
+    width:100%;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.hero{
+
+    padding:50px 20px;
+
+}
+
+.hero h1{
+
+    font-size:28px;
+
+}
+
+.card,
+#resume{
+
+    padding:20px;
+
+}
+
+.logo{
+
+    font-size:22px;
+
+}
+
+}
+
+/*=====================
+      PRINT PDF
+======================*/
+
+@media print{
+
+header,
+.hero,
+.resume-form{
+
+    display:none;
+
+}
+
+.resume-container{
+
+    display:block;
+
+    width:100%;
+
+}
+
+.resume-preview{
+
+    position:static;
+
+}
+
+#resume{
+
+    box-shadow:none;
+
+    border:none;
+
+    margin:0;
+
+    padding:0;
+
+}
+
+}

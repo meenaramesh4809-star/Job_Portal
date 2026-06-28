@@ -1,0 +1,988 @@
+/*==================================================
+        CAREERVERSE EMPLOYER DASHBOARD
+                PART 1
+===================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+:root{
+
+    --primary:#4F46E5;
+    --secondary:#06B6D4;
+    --success:#22C55E;
+    --warning:#F59E0B;
+    --danger:#EF4444;
+
+    --dark:#111827;
+    --gray:#6B7280;
+    --light:#F8FAFC;
+    --white:#ffffff;
+
+}
+
+body{
+
+    background:#F5F7FB;
+
+    color:var(--dark);
+
+}
+
+.dashboard{
+
+    display:flex;
+
+    min-height:100vh;
+
+}
+
+/*====================
+        SIDEBAR
+======================*/
+
+.sidebar{
+
+    width:270px;
+
+    background:linear-gradient(180deg,#4F46E5,#4338CA);
+
+    color:white;
+
+    padding:30px;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    bottom:0;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin-bottom:45px;
+
+}
+
+.logo i{
+
+    font-size:34px;
+
+}
+
+.logo h2{
+
+    font-size:28px;
+
+}
+
+.menu{
+
+    list-style:none;
+
+}
+
+.menu li{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:16px;
+
+    margin-bottom:12px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.menu li:hover{
+
+    background:rgba(255,255,255,.18);
+
+}
+
+.menu li.active{
+
+    background:white;
+
+    color:var(--primary);
+
+    font-weight:600;
+
+}
+
+/*====================
+     MAIN CONTENT
+======================*/
+
+.main-content{
+
+    margin-left:270px;
+
+    flex:1;
+
+    padding:35px;
+
+}
+
+/*====================
+       TOPBAR
+======================*/
+
+.topbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:40px;
+
+}
+
+.left-top{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.menu-toggle{
+
+    width:45px;
+
+    height:45px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:var(--primary);
+
+    color:white;
+
+    display:none;
+
+    cursor:pointer;
+
+}
+
+.search-box{
+
+    display:flex;
+
+    align-items:center;
+
+    background:white;
+
+    padding:12px 18px;
+
+    border-radius:12px;
+
+    width:380px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.search-box i{
+
+    color:#777;
+
+}
+
+.search-box input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    margin-left:12px;
+
+}
+
+.top-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.icon-btn,
+.theme-btn{
+
+    width:46px;
+
+    height:46px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    background:white;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.profile img{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+}
+
+.profile p{
+
+    color:var(--gray);
+
+    font-size:14px;
+
+}
+
+/*====================
+      PAGE TITLE
+======================*/
+
+.page-title{
+
+    margin-bottom:35px;
+
+}
+
+.page-title h2{
+
+    font-size:34px;
+
+    margin-bottom:8px;
+
+}
+
+.page-title p{
+
+    color:var(--gray);
+
+}
+
+/*====================
+    STATISTICS GRID
+======================*/
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+    margin-bottom:40px;
+
+}
+
+.stat-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    gap:20px;
+
+    align-items:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.icon{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    font-size:28px;
+
+}
+
+.blue{
+
+    background:#4F46E5;
+
+}
+
+.green{
+
+    background:#22C55E;
+
+}
+
+.orange{
+
+    background:#F59E0B;
+
+}
+
+.purple{
+
+    background:#8B5CF6;
+
+}
+
+.info h3{
+
+    font-size:30px;
+
+}
+
+.info p{
+
+    color:var(--gray);
+
+    margin:6px 0;
+
+}
+
+.info span{
+
+    color:#22C55E;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+/*==================================================
+        CAREERVERSE EMPLOYER DASHBOARD
+                PART 2
+===================================================*/
+
+/*====================
+     SECTION HEADER
+======================*/
+
+.section-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+
+}
+
+.section-header h2{
+
+    font-size:24px;
+
+    color:var(--dark);
+
+}
+
+.new-job{
+
+    background:linear-gradient(45deg,var(--primary),var(--secondary));
+
+    color:#fff;
+
+    border:none;
+
+    padding:12px 24px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.new-job:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 24px rgba(79,70,229,.25);
+
+}
+
+/*====================
+        TABLE
+======================*/
+
+.table-section{
+
+    background:#fff;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    margin-bottom:40px;
+
+    overflow-x:auto;
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+thead{
+
+    background:#EEF2FF;
+
+}
+
+th{
+
+    padding:18px;
+
+    text-align:left;
+
+    color:var(--primary);
+
+    font-weight:600;
+
+}
+
+td{
+
+    padding:18px;
+
+    border-bottom:1px solid #eee;
+
+}
+
+tbody tr{
+
+    transition:.3s;
+
+}
+
+tbody tr:hover{
+
+    background:#F9FAFB;
+
+}
+
+td button{
+
+    border:none;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    padding:8px 16px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+td button:hover{
+
+    background:#3730A3;
+
+}
+
+/*====================
+      STATUS BADGES
+======================*/
+
+.status{
+
+    padding:6px 14px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.status.active{
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+}
+
+.status.closed{
+
+    background:#FEE2E2;
+
+    color:#B91C1C;
+
+}
+
+/*====================
+    APPLICANTS
+======================*/
+
+.applicants{
+
+    background:#fff;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.applicant-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.applicant{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:18px;
+
+    border:1px solid #eee;
+
+    border-radius:14px;
+
+    transition:.3s;
+
+}
+
+.applicant:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.applicant img{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+}
+
+.applicant div{
+
+    flex:1;
+
+    margin-left:20px;
+
+}
+
+.applicant h4{
+
+    margin-bottom:5px;
+
+}
+
+.applicant p{
+
+    color:var(--gray);
+
+    font-size:14px;
+
+}
+
+.applicant button{
+
+    border:none;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    padding:10px 18px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.applicant button:hover{
+
+    background:#3730A3;
+
+}
+
+/*====================
+      ANIMATIONS
+======================*/
+
+.stat-card,
+.table-section,
+.applicants{
+
+    animation:fadeUp .6s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*====================
+      DARK MODE
+======================*/
+
+body.dark{
+
+    background:#0F172A;
+
+    color:#fff;
+
+}
+
+body.dark .table-section,
+body.dark .applicants,
+body.dark .stat-card,
+body.dark .search-box,
+body.dark .icon-btn,
+body.dark .theme-btn{
+
+    background:#1E293B;
+
+    color:#fff;
+
+}
+
+body.dark table thead{
+
+    background:#334155;
+
+}
+
+body.dark td{
+
+    border-color:#334155;
+
+}
+
+body.dark tbody tr:hover{
+
+    background:#273449;
+
+}
+
+body.dark .page-title p,
+body.dark .profile p,
+body.dark .info p,
+body.dark .applicant p{
+
+    color:#CBD5E1;
+
+}
+
+body.dark .search-box input{
+
+    background:transparent;
+
+    color:#fff;
+
+}
+
+/*====================
+      RESPONSIVE
+======================*/
+
+@media(max-width:1200px){
+
+.stats-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:992px){
+
+.sidebar{
+
+    left:-270px;
+
+    transition:.3s;
+
+}
+
+.sidebar.active{
+
+    left:0;
+
+}
+
+.main-content{
+
+    margin-left:0;
+
+}
+
+.menu-toggle{
+
+    display:block;
+
+}
+
+.topbar{
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+}
+
+.search-box{
+
+    width:100%;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.stats-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.profile div{
+
+    display:none;
+
+}
+
+.applicant{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:15px;
+
+}
+
+.applicant div{
+
+    margin-left:0;
+
+}
+
+.applicant button{
+
+    width:100%;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.main-content{
+
+    padding:20px;
+
+}
+
+.page-title h2{
+
+    font-size:28px;
+
+}
+
+.section-header{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:15px;
+
+}
+
+.new-job{
+
+    width:100%;
+
+}
+
+table{
+
+    min-width:700px;
+
+}
+
+}
+/*=========================
+        TOAST
+==========================*/
+
+.toast{
+
+position:fixed;
+
+bottom:30px;
+
+right:30px;
+
+background:#4F46E5;
+
+color:#fff;
+
+padding:15px 25px;
+
+border-radius:10px;
+
+opacity:0;
+
+transform:translateY(30px);
+
+transition:.35s;
+
+z-index:9999;
+
+}
+
+.toast.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+/*=========================
+      PAGE LOADING
+==========================*/
+
+body{
+
+opacity:0;
+
+transition:1s;
+
+}
+
+body.loaded{
+
+opacity:1;
+
+}

@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CareerVerse | Job Portal</title>
+
+<!-- Google Font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- CSS -->
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/images.css">
+
+</head>
+
+
+<body>
+ 
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+<i class="fa-solid fa-briefcase"></i>
+<a href="index.html" style="color: inherit; text-decoration: none;">CareerVerse</a>
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="jobs.html">Jobs</a></li>
+
+<li><a href="#companies">Companies</a></li>
+
+<li><a href="#tips">Career Tips</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<div class="nav-buttons">
+
+<button class="login-btn" onclick="window.location.href='login.html'">
+Login
+</button>
+
+<button class="register-btn" onclick="window.location.href='register.html'">
+Register
+</button>
+<button class="dark-mode">
+    <i class="fa-solid fa-moon"></i>
+</button>
+
+</div>
+
+<div class="menu-btn">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+<div class="hero-left">
+
+<h1>
+Find Your
+<span>Dream Job</span>
+with CareerVerse
+</h1>
+
+<p>
+
+Discover thousands of jobs from top companies.
+Search smarter with personalized recommendations,
+salary insights, and instant applications.
+
+</p>
+
+<div class="search-box">
+
+<input
+type="text"
+placeholder="Job title or keyword">
+
+<input
+type="text"
+placeholder="Location">
+
+<button onclick="window.location.href='jobs.html'">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+Search
+
+</button>
+
+</div>
+
+<div class="hero-stats">
+
+<div>
+
+<h2>25K+</h2>
+
+<p>Jobs</p>
+
+</div>
+
+<div>
+
+<h2>12K+</h2>
+
+<p>Companies</p>
+
+</div>
+
+<div>
+
+<h2>5M+</h2>
+
+<p>Users</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="hero-right">
+
+<img
+src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=900"
+alt="Career">
+
+</div>
+
+</section>
+
+<!-- Floating Shapes -->
+
+<div class="circle one"></div>
+
+<div class="circle two"></div>
+
+<div class="circle three"></div>
+
+<!-- =========================
+      POPULAR CATEGORIES
+========================== -->
+
+<section class="categories">
+
+    <div class="section-title">
+
+        <h2>Explore Popular Categories</h2>
+
+        <p>
+            Find jobs across the fastest growing industries.
+        </p>
+
+    </div>
+
+    <div class="category-grid">
+
+        <div class="category-card hidden-item">
+
+            <i class="fa-solid fa-code"></i>
+
+            <h3>Software Development</h3>
+
+            <p>12,540 Jobs</p>
+
+        </div>
+
+        <div class="category-card hidden-item">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            <h3>Marketing</h3>
+
+            <p>8,420 Jobs</p>
+
+        </div>
+
+        <div class="category-card hidden-item">
+
+            <i class="fa-solid fa-user-doctor"></i>
+
+            <h3>Healthcare</h3>
+
+            <p>10,320 Jobs</p>
+
+        </div>
+
+        <div class="category-card hidden-item">
+
+            <i class="fa-solid fa-building"></i>
+
+            <h3>Finance</h3>
+
+            <p>6,750 Jobs</p>
+
+        </div>
+
+        <div class="category-card hidden-item">
+
+            <i class="fa-solid fa-palette"></i>
+
+            <h3>UI / UX Design</h3>
+
+            <p>4,210 Jobs</p>
+
+        </div>
+
+        <div class="category-card hidden-item">
+
+            <i class="fa-solid fa-bullhorn"></i>
+
+            <h3>Sales</h3>
+
+            <p>7,900 Jobs</p>
+
+        </div>
+
+        <div class="category-card hidden-item">
+
+            <i class="fa-solid fa-graduation-cap"></i>
+
+            <h3>Education</h3>
+
+            <p>5,870 Jobs</p>
+
+        </div>
+
+        <div class="category-card hidden-item">
+
+            <i class="fa-solid fa-robot"></i>
+
+            <h3>Artificial Intelligence</h3>
+
+            <p>3,400 Jobs</p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================
+     FEATURED COMPANIES
+========================= -->
+
+<section class="companies" id="companies">
+
+    <div class="section-title">
+        <h2>Featured Companies</h2>
+        <p>Discover top employers hiring talented professionals.</p>
+    </div>
+
+    <div class="company-grid">
+
+        <!-- Company Card -->
+        <div class="company-card hidden-item">
+
+            <div class="company-logo google">
+                <i class="fa-brands fa-google"></i>
+            </div>
+
+            <h3>Google</h3>
+
+            <span class="location">
+                <i class="fa-solid fa-location-dot"></i>
+                Mountain View, USA
+            </span>
+
+            <div class="rating">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+            <div class="job-count">
+                125 Open Positions
+            </div>
+
+            <button onclick="window.location.href='jobs.html'">View Jobs</button>
+
+        </div>
+
+        <!-- Company Card -->
+
+        <div class="company-card hidden-item">
+
+            <div class="company-logo microsoft">
+                <i class="fa-brands fa-microsoft"></i>
+            </div>
+
+            <h3>Microsoft</h3>
+
+            <span class="location">
+                <i class="fa-solid fa-location-dot"></i>
+                Redmond, USA
+            </span>
+
+            <div class="rating">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+            <div class="job-count">
+                95 Open Positions
+            </div>
+
+            <button onclick="window.location.href='jobs.html'">View Jobs</button>
+
+        </div>
+
+        <!-- Company Card -->
+
+        <div class="company-card hidden-item">
+
+            <div class="company-logo amazon">
+                <i class="fa-brands fa-amazon"></i>
+            </div>
+
+            <h3>Amazon</h3>
+
+            <span class="location">
+                <i class="fa-solid fa-location-dot"></i>
+                Seattle, USA
+            </span>
+
+            <div class="rating">
+                ⭐⭐⭐⭐☆
+            </div>
+
+            <div class="job-count">
+                210 Open Positions
+            </div>
+
+            <button onclick="window.location.href='jobs.html'">View Jobs</button>
+
+        </div>
+
+        <!-- Company Card -->
+
+        <div class="company-card hidden-item">
+
+            <div class="company-logo apple">
+                <i class="fa-brands fa-apple"></i>
+            </div>
+
+            <h3>Apple</h3>
+
+            <span class="location">
+                <i class="fa-solid fa-location-dot"></i>
+                California, USA
+            </span>
+
+            <div class="rating">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+            <div class="job-count">
+                72 Open Positions
+            </div>
+
+            <button onclick="window.location.href='jobs.html'">View Jobs</button>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================
+        TRENDING JOBS
+========================= -->
+
+<section class="jobs">
+
+    <div class="section-title">
+        <h2>Trending Jobs</h2>
+        <p>Apply to the latest opportunities from top companies.</p>
+    </div>
+
+    <div class="job-container">
+
+        <!-- Job Card -->
+        <div class="job-card hidden-item">
+
+            <div class="job-header">
+
+                <div class="job-logo google">
+                    <i class="fa-brands fa-google"></i>
+                </div>
+
+                <button class="save-job">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+
+            </div>
+
+            <h3>Frontend Developer</h3>
+
+            <p class="company-name">Google</p>
+
+            <div class="job-info">
+
+                <span><i class="fa-solid fa-location-dot"></i> Remote</span>
+
+                <span><i class="fa-solid fa-money-bill-wave"></i> ₹12-18 LPA</span>
+
+            </div>
+
+            <div class="job-tags">
+
+                <span>Full Time</span>
+                <span>React</span>
+                <span>JavaScript</span>
+
+            </div>
+
+            <div class="job-footer">
+
+                <small>2 Days Ago</small>
+
+                <button class="apply-btn" onclick="window.location.href='job-details.html'">
+                    Apply Now
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Card -->
+
+        <div class="job-card hidden-item">
+
+            <div class="job-header">
+
+                <div class="job-logo microsoft">
+                    <i class="fa-brands fa-microsoft"></i>
+                </div>
+
+                <button class="save-job">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+
+            </div>
+
+            <h3>UI / UX Designer</h3>
+
+            <p class="company-name">Microsoft</p>
+
+            <div class="job-info">
+
+                <span><i class="fa-solid fa-location-dot"></i> Bangalore</span>
+
+                <span><i class="fa-solid fa-money-bill-wave"></i> ₹10-15 LPA</span>
+
+            </div>
+
+            <div class="job-tags">
+
+                <span>Hybrid</span>
+                <span>Figma</span>
+                <span>Adobe XD</span>
+
+            </div>
+
+            <div class="job-footer">
+
+                <small>Today</small>
+
+                <button class="apply-btn" onclick="window.location.href='job-details.html'">
+                    Apply Now
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Card -->
+
+        <div class="job-card hidden-item">
+
+            <div class="job-header">
+
+                <div class="job-logo amazon">
+                    <i class="fa-brands fa-amazon"></i>
+                </div>
+
+                <button class="save-job">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+
+            </div>
+
+            <h3>Cloud Engineer</h3>
+
+            <p class="company-name">Amazon</p>
+
+            <div class="job-info">
+
+                <span><i class="fa-solid fa-location-dot"></i> Hyderabad</span>
+
+                <span><i class="fa-solid fa-money-bill-wave"></i> ₹18-24 LPA</span>
+
+            </div>
+
+            <div class="job-tags">
+
+                <span>AWS</span>
+                <span>DevOps</span>
+                <span>Full Time</span>
+
+            </div>
+
+            <div class="job-footer">
+
+                <small>5 Hours Ago</small>
+
+                <button class="apply-btn" onclick="window.location.href='job-details.html'">
+                    Apply Now
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+        CAREER TIPS
+========================= -->
+
+<section class="tips" id="tips">
+
+    <div class="section-title">
+        <h2>Career Tips</h2>
+        <p>Read expert advice to strengthen your job search and grow your career.</p>
+    </div>
+
+    <div class="tips-grid">
+
+        <div class="tip-card hidden-item">
+            <h3>Build a Strong Resume</h3>
+            <p>Highlight skills, achievements, and concise experience to make your profile stand out.</p>
+        </div>
+
+        <div class="tip-card hidden-item">
+            <h3>Prepare for Interviews</h3>
+            <p>Practice common questions, research companies, and share examples of your impact.</p>
+        </div>
+
+        <div class="tip-card hidden-item">
+            <h3>Network Smartly</h3>
+            <p>Connect with professionals, join communities, and follow up after conversations.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+        CONTACT
+========================= -->
+
+<section class="contact" id="contact">
+
+    <div class="section-title">
+        <h2>Contact Us</h2>
+        <p>Have questions? Reach out to our support team.</p>
+    </div>
+
+    <div class="contact-card hidden-item">
+
+        <div class="contact-details">
+            <div>
+                <h3>Email</h3>
+                <p>support@careerverse.com</p>
+            </div>
+            <div>
+                <h3>Phone</h3>
+                <p>+1 800 123 4567</p>
+            </div>
+            <div>
+                <h3>Location</h3>
+                <p>San Francisco, CA</p>
+            </div>
+        </div>
+
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" />
+            <input type="email" placeholder="Your Email" />
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button type="button">Send Message</button>
+        </form>
+
+    </div>
+
+</section>
+
+<!-- JS -->
+<script src="js/script.js"></script>
+
+</body>
+</html>

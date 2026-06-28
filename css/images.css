@@ -1,0 +1,328 @@
+/* ================================================
+   IMAGE STYLING - CareerVerse Portal
+   Ensures all images display correctly
+   ================================================ */
+
+/* ==================== HERO IMAGES ==================== */
+
+.hero-right img {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    animation: slideInRight 0.8s ease-out;
+}
+
+.register-section .left img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+    display: block;
+}
+
+/* ==================== PROFILE AVATARS ==================== */
+
+/* Standard Profile Picture */
+.profile img,
+.profile-btn img,
+.profile-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 3px solid #007bff;
+}
+
+/* Profile Upload Preview */
+#profilePreview,
+.profile-upload img,
+.profile-photo img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 4px solid #007bff;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Team Member Avatars */
+.team-member img,
+.member-avatar img,
+.recruiter-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+}
+
+/* Navigation Profile */
+nav .profile img,
+.navbar .profile img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+nav .profile img:hover,
+.navbar .profile img:hover {
+    transform: scale(1.1);
+}
+
+/* Resume Preview */
+.preview-header img,
+#previewImage {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #ddd;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ==================== COMPANY LOGOS ==================== */
+
+.company-logo,
+.job-logo,
+.logo-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    font-size: 30px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.company-logo img,
+.job-logo img,
+.logo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+/* Company Logo Variations */
+.company-logo.google {
+    background: #4285F4;
+}
+
+.company-logo.microsoft {
+    background: #00A4EF;
+}
+
+.company-logo.amazon {
+    background: #FF9900;
+    color: #000;
+}
+
+.company-logo.apple {
+    background: #000;
+}
+
+/* ==================== RESPONSIVE IMAGES ==================== */
+
+@media (max-width: 768px) {
+    .hero-right img {
+        max-width: 100%;
+        border-radius: 8px;
+    }
+
+    .register-section .left img {
+        max-width: 300px;
+    }
+
+    #profilePreview,
+    .profile-upload img {
+        width: 120px;
+        height: 120px;
+    }
+
+    nav .profile img,
+    .navbar .profile img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .company-logo,
+    .job-logo {
+        width: 50px;
+        height: 50px;
+        font-size: 24px;
+    }
+
+    .preview-header img,
+    #previewImage {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-right img {
+        border-radius: 6px;
+    }
+
+    #profilePreview,
+    .profile-upload img {
+        width: 100px;
+        height: 100px;
+        border-width: 3px;
+    }
+
+    nav .profile img,
+    .navbar .profile img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .company-logo,
+    .job-logo {
+        width: 45px;
+        height: 45px;
+        font-size: 20px;
+    }
+}
+
+/* ==================== IMAGE ANIMATIONS ==================== */
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Image Loading Animation */
+img {
+    animation: fadeIn 0.6s ease-in;
+}
+
+/* ==================== IMAGE HOVER EFFECTS ==================== */
+
+.company-card img,
+.job-card img,
+.category-card img {
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.company-card:hover img,
+.job-card:hover img,
+.category-card:hover img {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+/* ==================== ALT TEXT FALLBACK ==================== */
+
+img[alt] {
+    position: relative;
+}
+
+img:broken {
+    display: block;
+    font-family: sans-serif;
+    font-weight: bold;
+    text-align: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+/* ==================== ACCESSIBILITY ==================== */
+
+/* Ensure images are visible and accessible */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Skip link for images */
+a[href*="image"] {
+    outline: 2px solid #007bff;
+    outline-offset: 2px;
+}
+
+/* Focus state for keyboard navigation */
+img:focus {
+    outline: 2px solid #007bff;
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+/* ==================== PERFORMANCE OPTIMIZATION ==================== */
+
+/* Lazy loading images */
+img[loading="lazy"] {
+    /* Native lazy loading support */
+}
+
+/* WebP support with fallback */
+picture img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* ==================== UTILITY CLASSES ==================== */
+
+.img-cover {
+    object-fit: cover;
+    object-position: center;
+}
+
+.img-contain {
+    object-fit: contain;
+    object-position: center;
+}
+
+.img-rounded {
+    border-radius: 8px;
+}
+
+.img-circle {
+    border-radius: 50%;
+}
+
+.img-shadow {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.img-responsive {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+}
+
+/* ================================================
+   End of Image Styling
+   ================================================ */
